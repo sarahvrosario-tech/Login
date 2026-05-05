@@ -9,12 +9,12 @@
     </PropertyGroup>
 
     <ItemGroup>
-      <None Remove="Images\cachorrinho.peg.jpeg" />
-      <Resource Include="Images\cachorrinho.peg.jpeg" />
-      <None Remove="Images\padrao.jpg" />
-      <Resource Include="Images\padrao.jpg" />
-      <None Remove="Images\padrao.png" />
-      <Resource Include="Images\padrao.png" />
+        <None Remove="Images\cachorrinho.peg.jpeg"/>
+        <Resource Include="Images\cachorrinho.peg.jpeg"/>
+        <None Remove="Images\padrao.jpg"/>
+        <Resource Include="Images\padrao.jpg"/>
+        <None Remove="Images\padrao.png"/>
+        <Resource Include="Images\padrao.png"/>
     </ItemGroup>
 
 </Project>

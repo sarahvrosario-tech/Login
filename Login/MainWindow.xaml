@@ -6,28 +6,24 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
-        <TextBlock Background="#FF69B4"/> 
-        
-        
-        
+        <TextBlock Background="#FF69B4" />
+
+
         <StackPanel Margin="20">
             <TextBlock Text="Nome de usuario" />
             <TextBox Height="45" FontSize="16" x:Name="tbUsuario" />
-<TextBlock Background="Purple"/>
+            <TextBlock Background="Purple" />
             <TextBlock Text="Senha" />
             <TextBox Height="45" x:Name="tbSenha" />
-            <TextBlock Background="DarkBlue"/>
-            
+            <TextBlock Background="DarkBlue" />
 
 
             <Button Content="Fazer login" Click="ButtonLogin" />
             <Button Content="Cadastrar" Click="ButtonCadrasto" />
-                <Button Background="#FFFF"/>
-            <Button Foreground="CornflowerBlue"/>
-            
-                
+            <Button Background="#FFFF" />
+            <Button Foreground="CornflowerBlue" />
 
 
-         </StackPanel>
+        </StackPanel>
     </Grid>
 </Window>
